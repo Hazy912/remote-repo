@@ -1,0 +1,16 @@
+# 忽略构建目录
+build/
+# 忽略编译产生的文件，如 .o, .so, .a, 可执行文件等
+*.o
+*.so
+*.dll
+*.dylib
+*.a
+*.exe
+# 忽略IDE特定文件，如VS Code的配置文件夹（如果使用的话）
+.vscode/
+# 忽略CMake的临时文件
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
